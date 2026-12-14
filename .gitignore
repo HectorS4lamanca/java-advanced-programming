@@ -1,0 +1,11 @@
+# Original course folders (clean copies are in payroll-system/ and exercises/)
+/project/
+/assignemnt1/
+/assignemnt2/
+/assignemnt3/
+
+# NetBeans local files and build output
+build/
+dist/
+nbproject/private/
+*.class
