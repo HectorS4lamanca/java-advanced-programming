@@ -8,9 +8,9 @@ Report Type: Sorted by Total Sales Amount (High to Low)
 +---------------------------------------------------------------+
 | ID |	 Salesman Name 		| Cars Sold 	| Total Sales(RM)       |
 +---------------------------------------------------------------+
-|  1102 | Muhammad Azfar		|	4	|	900000.00	|
-|  1008 | Aqil Hilman Subaidah		|	7	|	890000.00	|
-|  1009 | Ahmed Najman Iqbal		|	3	|	309000.00	|
-|  1101 | Muhammad Aqil		|	3	|	200000.00	|
-|  1103 | Muhammad Haziq		|	2	|	100000.00	|
-|  9902 | AHMAD MUIZ		|	1	|	50000.00	|
+|  1102 | Adam Hakimi		|	4	|	900000.00	|
+|  1008 | Farid Iskandar		|	7	|	890000.00	|
+|  1009 | Lim Wei Jie		|	3	|	309000.00	|
+|  1101 | Nurul Aina		|	3	|	200000.00	|
+|  1103 | Ravi Kumar		|	2	|	100000.00	|
+|  9902 | Siti Hajar		|	1	|	50000.00	|
